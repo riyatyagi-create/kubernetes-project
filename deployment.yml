@@ -1,0 +1,17 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: riya-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: riya-app
+  template:
+    metadata:
+      labels:
+        app: riya-app
+    spec:
+      containers:
+      - name: riya-container
+        image: nginx
